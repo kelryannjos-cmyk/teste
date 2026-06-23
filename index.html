@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>VÍRGULA IMPORTS</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js"></script>
+</head>
+
+<body>
+  <header>
+    <h1>Vírgula Imports</h1>
+    <p>Pimenta/Mascote - Bahia</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre a Loja</a>
+    <a href="contato.html">Fale Conosco</a>
+  </nav>
+
+  <main>
+    <section id="seja bem-vindo">
+      <h2>Complete seu estilo</h2>
+      <p>mais de 300 pedidos entregues com sucesso! Encontre as melhores roupas de streetwear com envio para todo o Brasil.</p>
+    </section>
+       
+    <section id="vitrine">
+      <h2>Nossa Vitrine</h2>
+      <p>Filtre por categoria:</p>
+
+      <div class="filtros-container">
+        <button class="btn-filtro active" data-categoria="todos">Todos</button>
+        <button class="btn-filtro" data-categoria="camisas">Camisas</button>
+        <button class="btn-filtro" data-categoria="conjuntos">Conjuntos</button>
+        <button class="btn-filtro" data-categoria="shorts">Shorts</button>
+      </div>
+
+      <div class="produtos-grid">
+        
+        <div class="produto-card" data-categoria="camisas">
+          <h3>Camisa Importada Dry-Fit</h3>
+          <p>Alta qualidade e caimento perfeito no corpo.</p>
+          <span class="preco">R$ 129,90</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="camisas">
+          <h3>Camisa Casual Premium</h3>
+          <p>O estilo streetwear ideal para o fim de semana.</p>
+          <span class="preco">R$ 139,90</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="conjuntos">
+          <h3>Conjunto Esportivo Imports</h3>
+          <p>Conforto e estilo combinados em uma só peça.</p>
+          <span class="preco">R$ 219,90</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+
+        <div class="produto-card" data-categoria="shorts">
+          <h3>Shorts Streetwear Classic</h3>
+          <p>para completar o seu visual.</p>
+          <span class="preco">R$ 79,90</span>
+          <button class="btn-comprar">Comprar</button>
+        </div>
+
+      </div>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

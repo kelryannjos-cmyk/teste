@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato - VÍRGULA IMPORTS</title>
+  <!-- Usa a mesma ligação que funcionou nas outras páginas -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>Vírgula Imports</h1>
+    <p>Pimenta/Mascote - Bahia</p>
+    <button id="toggle-theme">Alternar Tema</button>
+  </header>
+
+  <nav>
+    <a href="index.html">Início</a>
+    <a href="sobre.html">Sobre a Loja</a>
+    <a href="contato.html" class="active">Fale Conosco</a>
+  </nav>
+
+  <main>
+    <section id="contato">
+      <h2>Fale Conosco</h2>
+      <p>Ficou com alguma dúvida sobre tamanhos, prazos de entrega ou quer fazer um pedido sob encomenda? Deixe sua mensagem abaixo!</p>
+      
+      <form id="form-contato">
+        <label for="nome">Nome Completo:</label>
+        <input type="text" id="nome" required placeholder="Digite seu nome">
+
+        <label for="email">E-mail de Contato:</label>
+        <input type="email" id="email" required placeholder="seuemail@exemplo.com">
+
+        <label for="mensagem">Sua Mensagem / Dúvida:</label>
+        <textarea id="mensagem" required placeholder="Escreva aqui os detalhes do que você precisa..."></textarea>
+
+        <button type="submit">Enviar Mensagem</button>
+      </form>
+      <!-- Div onde o JavaScript vai injetar a mensagem de sucesso personalizada -->
+      <div id="feedback-envio" style="margin-top: 15px; font-weight: bold; color: #ffffff;"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 VÍRGULA IMPORTS. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Usa a mesma ligação de script que funcionou nas outras páginas -->
+  <script src="js/script.js"></script>
+</body>
+</html>

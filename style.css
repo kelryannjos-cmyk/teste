@@ -1,0 +1,214 @@
+/* ==========================================================================
+   ESTILOS GERAIS & IDENTIDADE VISUAL (VÍRGULA IMPORTS)
+   ========================================================================== */
+body {
+  font-family: 'Segoe UI', Arial, sans-serif;
+  background-color: #121212; /* Fundo escuro como o Instagram da marca */
+  color: #f5f5f5;
+  margin: 0;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+  background-color: #000000;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+  border-bottom: 2px solid #222;
+}
+
+#toggle-theme {
+  background-color: #f5f5f5;
+  color: #000;
+  border: none;
+  padding: 8px 16px;
+  font-weight: bold;
+  border-radius: 20px;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+nav {
+  background-color: #1a1a1a;
+  text-align: center;
+  padding: 15px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+nav a {
+  text-decoration: none;
+  color: #aaa;
+  font-weight: bold;
+  margin: 0 15px;
+  display: inline-block;
+  transition: color 0.2s, transform 0.2s;
+}
+
+nav a:hover, nav a.active {
+  color: #fff;
+  transform: scale(1.05);
+}
+
+main {
+  width: 85%;
+  max-width: 1100px;
+  margin: auto;
+  padding: 30px 0;
+}
+
+section {
+  background-color: #1a1a1a; /* Blocos levemente mais claros que o fundo principal */
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 8px;
+  box-shadow: 0px 4px 15px rgba(0,0,0,0.5);
+  border: 1px solid #292929;
+}
+
+h2 {
+  color: #ffffff;
+  margin-top: 0;
+}
+
+ul {
+  padding-left: 20px;
+}
+
+li {
+  margin-bottom: 12px;
+  color: #ccc;
+}
+
+footer {
+  background-color: #000;
+  color: #777;
+  text-align: center;
+  padding: 20px;
+  font-size: 14px;
+  border-top: 1px solid #222;
+}
+
+/* ==========================================================================
+   ESTILOS DA VITRINE & CARDS
+   ========================================================================== */
+.filtros-container {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.btn-filtro {
+  background-color: transparent;
+  color: #fff;
+  border: 1px solid #444;
+  padding: 8px 18px;
+  margin: 5px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.btn-filtro:hover, .btn-filtro.active {
+  background-color: #fff;
+  color: #000;
+  border-color: #fff;
+}
+
+.produtos-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+}
+
+.produto-card {
+  background-color: #222;
+  border: 1px solid #333;
+  padding: 20px;
+  border-radius: 6px;
+  text-align: center;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.produto-card:hover {
+  transform: translateY(-5px);
+  border-color: #555;
+}
+
+.preco {
+  display: block;
+  font-weight: bold;
+  color: #fff;
+  font-size: 20px;
+  margin: 15px 0;
+}
+
+.btn-comprar {
+  background-color: #fff;
+  color: #000;
+  border: none;
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+  width: 100%;
+}
+
+.btn-comprar:hover {
+  background-color: #ccc;
+}
+
+/* ==========================================================================
+   FORMULÁRIO (contato.html)
+   ========================================================================== */
+form {
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  margin-top: 15px;
+  font-weight: bold;
+  color: #ccc;
+}
+
+input[type="text"], input[type="email"], textarea {
+  padding: 12px;
+  margin-top: 6px;
+  border: 1px solid #444;
+  background-color: #252525;
+  color: #fff;
+  border-radius: 4px;
+}
+
+input:focus, textarea:focus {
+  border-color: #fff;
+  outline: none;
+}
+
+form button[type="submit"] {
+  background-color: #fff;
+  color: #000;
+  border: none;
+  padding: 14px;
+  margin-top: 25px;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Modo Claro Invertido (Para o JavaScript de Alternância) */
+body.dark-mode {
+  background-color: #f4f4f4;
+  color: #333;
+}
+body.dark-mode section, body.dark-mode nav {
+  background-color: #fff;
+  border-color: #ddd;
+  color: #333;
+}
+body.dark-mode h2 { color: #000; }
+body.dark-mode .produto-card { background-color: #fcfcfc; border-color: #e0e0e0; }
+body.dark-mode .preco { color: #000; }
+body.dark-mode .btn-comprar, body.dark-mode form button[type="submit"] { background-color: #000; color: #fff; }
+body.dark-mode input, body.dark-mode textarea { background-color: #fff; color: #000; border-color: #ccc; }
